@@ -1,5 +1,4 @@
-# Advanced
-## Where do the files go?
+# Where do the files go?
 * `bin`:
 
   * The contents of `client` go into the `/bin` folder of the client zip
