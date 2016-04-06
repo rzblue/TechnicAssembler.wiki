@@ -20,4 +20,4 @@ The file structure required for TechnicAssembler to properly zip the files is re
     └── server  Server only mods
 ```
 
-All that is required is to place the files in their proper locations and [run the program](Running.md).
+All that is required is to place the files in their proper locations and [run the program](Running).
